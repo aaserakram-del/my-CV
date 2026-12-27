@@ -23,7 +23,7 @@ export const profile = {
   email: 'aaserakram@gmail.com',
   phone: "+201129296375",
   github: 'https://github.com/aaserakram-del',
-  linkedin: 'https://www.linkedin.com/in/asser-leo-302299377/',
+  linkedin: 'https://www.linkedin.com/in/asser-akram-302299377/',
 }
 
 // `id` must match the id of the section in the page.
