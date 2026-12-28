@@ -9,7 +9,7 @@ export const profile = {
   tagline:
     'First-year university student building clean, responsive and accessible user interfaces with React and Tailwind CSS.',
   about: [
-    "I'm a first-year university student passionate about Front-End development and crafting user interfaces that feel simple and polished.",
+    "I'm a first-year university student pass0ionate about Front-End development and crafting user interfaces that feel simple and polished.",
     "I'm looking for an internship where I can sharpen my skills, learn from experienced developers, and contribute to real-world projects.",
   ],
 
@@ -17,7 +17,7 @@ export const profile = {
   photo: '/profile.jpeg',
 
   // Put your CV in /public with this exact name, or change the path.
-  cvUrl: '/Asser-Akram-CV.pdf',
+  cvUrl: '/Asser_Akram_CV.docx',
 
   // TODO: replace with your real links.
   email: 'aaserakram@gmail.com',
